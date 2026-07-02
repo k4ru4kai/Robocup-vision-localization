@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Environments and secrets
+.env
+.venv/
+venv/
+env/
+
+# Dataset and generated visualizations
+spqr_dataset/
+report_HD_*.png
+
+# Large generated artifacts
+outputs/
+results/
